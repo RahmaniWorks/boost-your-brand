@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiverr Affiliate Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans">
+
+  <!-- Hero Section -->
+  <section class="text-center py-24 px-4 bg-gradient-to-r from-green-400 via-purple-600 to-pink-500 text-white shadow-xl">
+    <h1 class="text-5xl md:text-7xl font-extrabold mb-6 drop-shadow-lg animate-pulse">🚀 Boost Your Brand</h1>
+    <p class="text-lg md:text-2xl mb-10 opacity-90">Get pro logo design & insane Instagram growth with Fiverr Pro experts.</p>
+    <div class="flex flex-wrap justify-center gap-6">
+      <a href="YOUR_LOGO_AFFILIATE_LINK"
+         class="bg-gradient-to-r from-yellow-400 to-red-500 text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:scale-110 hover:from-red-500 hover:to-yellow-400 transition-transform duration-300">
+        Get a Pro Logo 🎨
+      </a>
+      <a href="YOUR_SOCIAL_AFFILIATE_LINK"
+         class="bg-gradient-to-r from-cyan-400 to-blue-600 text-white font-bold px-8 py-4 rounded-xl shadow-lg hover:scale-110 hover:from-blue-600 hover:to-cyan-400 transition-transform duration-300">
+        Grow on Instagram 📈
+      </a>
+    </div>
+  </section>
+
+  <!-- Value Proposition -->
+  <section class="py-20 px-6 max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+    <div class="bg-white/10 backdrop-blur-lg border border-green-400/50 p-8 rounded-2xl shadow-xl hover:scale-105 transition transform">
+      <h3 class="text-2xl font-bold mb-3 text-green-300">🔥 Pro Designers</h3>
+      <p class="text-gray-200">Elite freelancers making your brand shine with bold logos & identities.</p>
+    </div>
+    <div class="bg-white/10 backdrop-blur-lg border border-pink-400/50 p-8 rounded-2xl shadow-xl hover:scale-105 transition transform">
+      <h3 class="text-2xl font-bold mb-3 text-pink-300">⚡ Social Growth</h3>
+      <p class="text-gray-200">Crack the Instagram algorithm with custom growth strategies.</p>
+    </div>
+    <div class="bg-white/10 backdrop-blur-lg border border-cyan-400/50 p-8 rounded-2xl shadow-xl hover:scale-105 transition transform">
+      <h3 class="text-2xl font-bold mb-3 text-cyan-300">✅ Trusted Platform</h3>
+      <p class="text-gray-200">Fiverr Pro = verified, pro-level, and game-changing freelancers.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-16 px-6 max-w-3xl mx-auto">
+    <h2 class="text-4xl font-bold mb-10 text-center text-pink-400">❓ FAQ</h2>
+    
+    <details class="mb-6 bg-white/10 border border-purple-400/50 shadow-md p-5 rounded-lg group">
+      <summary class="cursor-pointer font-semibold flex justify-between items-center text-purple-300">
+        What is Fiverr Pro?
+        <span class="transform group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <p class="mt-3 text-gray-200">Fiverr Pro = elite freelancers, verified and trusted for top-tier services.</p>
+    </details>
+
+    <details class="mb-6 bg-white/10 border border-green-400/50 shadow-md p-5 rounded-lg group">
+      <summary class="cursor-pointer font-semibold flex justify-between items-center text-green-300">
+        Do I pay extra for Pro?
+        <span class="transform group-open:rotate-180 transition-transform">▼</span>
+      </summary>
+      <p class="mt-3 text-gray-200">No hidden fees. You just pay for the service package you select.</p>
+    </details>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-10 bg-black/70 backdrop-blur-xl text-gray-400 text-sm">
+    <p>&copy; <span id="year"></span> Fiverr Affiliate Site 🚀 | Affiliate links may earn commissions 💰</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
